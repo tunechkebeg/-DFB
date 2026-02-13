@@ -1,0 +1,43 @@
+html {
+    background-color: rgb(184, 118, 118)
+}
+h1 {
+    color: rgb(78, 41, 41);
+}
+h3 {
+    color: rgb(78, 41, 41);
+}
+.hr {
+    color: rgb(78, 41, 41);
+}
+
+button {
+    padding: 6px 15px;
+    font-size: 18px;
+    transition: 0.4s;
+    border: none;
+    color: rgb(146, 73, 73);
+    background-color: rgb(224, 173, 173);
+    cursor: grab;
+}
+button:hover {
+    background-color: black;
+}
+#message {
+    margin-top: 20px;
+    transition: 0.5s;
+}
+
+.heart {
+    position: fixed;
+    font-size: 70px;
+    pointer-events: none;
+    animation: explode 1s ease-out forwards;
+}
+
+@keyframes explode {
+    to {
+        transform: translate(var(--x), var(--y));
+        opacity: 0;
+    }
+}
